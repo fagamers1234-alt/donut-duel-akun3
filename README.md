@@ -9,6 +9,9 @@ Entry for the make.fun competition
 
 `main.ts` writes a donut recipe with exact amounts, a step-by-step method with times and temperatures, and a glaze, to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
+Entry v2 adds the oven preheat step before piping, so the bake
+time starts from a hot oven.
+
 The gate: the entry must be UTF-8 text of 1 to 1000 characters, not only
 white space. The program validates the line before
 writing and throws instead of producing an invalid entry.
